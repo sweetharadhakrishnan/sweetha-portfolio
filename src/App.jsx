@@ -1,26 +1,48 @@
+import { useState } from "react";
+import { FaMoon, FaSun } from "react-icons/fa";
 function App() {
-  return (
-    <div className="bg-gray-950 text-white min-h-screen px-6 md:px-20 py-10">
 
+  const [darkMode, setDarkMode] = useState(true);
+  return (
+<div className={darkMode ? "dark" : ""}>
+  <div className="min-h-screen transition duration-500 dark:bg-gray-950 dark:text-white bg-white text-gray-900 px-6 md:px-20 py-10">
       {/* Navbar */}
       <nav className="flex justify-between items-center mb-16">
-        <h1 className="text-xl font-bold text-purple-400">
-          Sweetha R
-        </h1>
 
-        <div className="space-x-6 text-gray-300 hidden md:block">
-          <a href="#about" className="hover:text-purple-400">About</a>
-          <a href="#skills" className="hover:text-purple-400">Skills</a>
-          <a href="#education" className="hover:text-purple-400">Education</a>
-          <a href="#projects" className="hover:text-purple-400">Projects</a>
-          <a href="#contact" className="hover:text-purple-400">Contact</a>
-        </div>
-      </nav>
+  <h1 className="text-xl font-bold text-purple-400">
+    Sweetha R
+  </h1>
+
+  <div className="flex items-center">
+
+    <div className="space-x-6 text-gray-300 hidden md:block mr-4">
+      <a href="#about" className="hover:text-purple-400">About</a>
+      <a href="#skills" className="hover:text-purple-400">Skills</a>
+      <a href="#education" className="hover:text-purple-400">Education</a>
+      <a href="#projects" className="hover:text-purple-400">Projects</a>
+      <a href="#contact" className="hover:text-purple-400">Contact</a>
+    </div>
+
+    <button
+      onClick={() => setDarkMode(!darkMode)}
+      className="p-2 rounded-full bg-gray-200 dark:bg-gray-800 shadow-md hover:scale-110 transition duration-300"
+    >
+      {darkMode ? (
+        <FaSun className="text-yellow-400 text-lg" />
+      ) : (
+        <FaMoon className="text-gray-800 text-lg" />
+      )}
+    </button>
+
+  </div>
+
+</nav>
 
 {/* Hero Section */}
-<header className="mb-20 flex flex-col md:flex-row md:items-center md:justify-between">
+<header className="mb-20 flex flex-col md:flex-row items-center md:justify-between gap-10">
 
-  <div>
+  {/* Left Content */}
+  <div className="text-center md:text-left">
     <h2 className="text-4xl md:text-6xl font-bold text-purple-400">
       Sweetha R
     </h2>
@@ -47,6 +69,15 @@ function App() {
     </div>
   </div>
 
+  {/* Profile Image */}
+  <div>
+    <img
+      src="/profile.jpeg"
+      alt="Sweetha R"
+      className="w-60 h-60 object-cover rounded-full border-4 border-purple-500 shadow-lg"
+    />
+  </div>
+
 </header>
       {/* About */}
       <section id="about" className="mb-20">
@@ -60,6 +91,63 @@ function App() {
           technical skills. I have strong logical thinking and problem-solving abilities.
         </p>
       </section>
+      {/* About Details Section */}
+<section className="mb-20">
+  <div className="grid md:grid-cols-2 gap-10">
+
+    {/* Left Content */}
+    <div>
+      <h2 className="text-2xl font-semibold text-purple-300 mb-4">
+        Education
+      </h2>
+      <p className="text-gray-300">
+        B.E. CSE, Panimalar Engineering College
+      </p>
+      <p className="text-gray-400 mb-6">
+        2023 — 2027
+      </p>
+
+      <h2 className="text-2xl font-semibold text-purple-300 mb-4">
+        Location
+      </h2>
+      <p className="text-gray-300 mb-6">
+        Pattukkottai,Thanjavur_Dt,Tamil Nadu, India.
+      </p>
+
+      <h2 className="text-2xl font-semibold text-purple-300 mb-4">
+        Career Objective
+      </h2>
+      <p className="text-gray-300">
+        Seeking a challenging role where I can apply my technical skills and grow in a dynamic environment.
+      </p>
+    </div>
+
+    {/* Right Stats Section */}
+    <div className="grid grid-cols-2 gap-6">
+
+      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+        <h3 className="text-3xl font-bold">8.9</h3>
+        <p className="text-gray-400 mt-2">CGPA</p>
+      </div>
+
+      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+        <h3 className="text-3xl font-bold">2</h3>
+        <p className="text-gray-400 mt-2">Internships</p>
+      </div>
+
+      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+        <h3 className="text-3xl font-bold">2+</h3>
+        <p className="text-gray-400 mt-2">Certifications</p>
+      </div>
+
+      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+        <h3 className="text-3xl font-bold">1+</h3>
+        <p className="text-gray-400 mt-2">Projects</p>
+      </div>
+
+    </div>
+  </div>
+</section>
 
       {/* Skills */}
       <section id="skills" className="mb-20">
@@ -154,7 +242,9 @@ function App() {
       </section>
 
     </div>
-  );
+      </div>
+  
+);
 }
 
 export default App;
