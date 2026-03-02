@@ -15,7 +15,7 @@ function App() {
 
   <div className="flex items-center">
 
-    <div className="space-x-6 text-gray-300 hidden md:block mr-4">
+    <div className="space-x-6 text-gray-700 dark:text-gray-300 hidden md:block mr-4">
       <a href="#about" className="hover:text-purple-400">About</a>
       <a href="#skills" className="hover:text-purple-400">Skills</a>
       <a href="#education" className="hover:text-purple-400">Education</a>
@@ -30,7 +30,7 @@ function App() {
       {darkMode ? (
         <FaSun className="text-yellow-400 text-lg" />
       ) : (
-        <FaMoon className="text-gray-800 text-lg" />
+        <FaMoon className="text-gray-500 dark:text-gray-400 text-lg" />
       )}
     </button>
 
@@ -47,8 +47,7 @@ function App() {
       Sweetha R
     </h2>
 
-    <p className="text-gray-400 mt-4 text-lg">
-      Computer Science Student | Web Developer | UI/UX Enthusiast
+<p className="text-gray-600 dark:text-gray-400 mt-4 text-lg">      Computer Science Student | Web Developer | UI/UX Enthusiast
     </p>
 
     <div className="mt-6 space-x-4">
@@ -84,7 +83,7 @@ function App() {
         <h2 className="text-2xl font-semibold text-purple-300 mb-4">
           About Me
         </h2>
-        <p className="text-gray-300 leading-relaxed">
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
           I’m a B.E. Computer Science and Engineering student at PEC, currently in my third year.
           I have a strong interest in Web Development, Java, Python, and UI/UX Designing.
           I enjoy building efficient, user-friendly applications while continuously improving my
@@ -100,24 +99,23 @@ function App() {
       <h2 className="text-2xl font-semibold text-purple-300 mb-4">
         Education
       </h2>
-      <p className="text-gray-300">
+      <p className="text-gray-700 dark:text-gray-300">
         B.E. CSE, Panimalar Engineering College
       </p>
-      <p className="text-gray-400 mb-6">
+      <p className="text-gray-500 dark:text-gray-400 mb-6">
         2023 — 2027
       </p>
 
       <h2 className="text-2xl font-semibold text-purple-300 mb-4">
         Location
       </h2>
-      <p className="text-gray-300 mb-6">
-        Pattukkottai,Thanjavur_Dt,Tamil Nadu, India.
+<p className="text-gray-700 dark:text-gray-300 mb-6">        Pattukkottai,Thanjavur_Dt,Tamil Nadu, India.
       </p>
 
       <h2 className="text-2xl font-semibold text-purple-300 mb-4">
         Career Objective
       </h2>
-      <p className="text-gray-300">
+      <p className="text-gray-700 dark:text-gray-300">
         Seeking a challenging role where I can apply my technical skills and grow in a dynamic environment.
       </p>
     </div>
@@ -125,24 +123,24 @@ function App() {
     {/* Right Stats Section */}
     <div className="grid grid-cols-2 gap-6">
 
-      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+      <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
         <h3 className="text-3xl font-bold">8.9</h3>
         <p className="text-gray-400 mt-2">CGPA</p>
       </div>
 
-      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+      <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
         <h3 className="text-3xl font-bold">2</h3>
-        <p className="text-gray-400 mt-2">Internships</p>
+        <p className="text-gray-500 dark:text-gray-400 mt-2">Internships</p>
       </div>
 
-      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+      <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
         <h3 className="text-3xl font-bold">2+</h3>
-        <p className="text-gray-400 mt-2">Certifications</p>
+        <p className="text-gray-500 dark:text-gray-400 mt-2">Certifications</p>
       </div>
 
-      <div className="bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
+      <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl text-center hover:bg-purple-600 transition duration-300">
         <h3 className="text-3xl font-bold">1+</h3>
-        <p className="text-gray-400 mt-2">Projects</p>
+        <p className="text-gray-500 dark:text-gray-400 mt-2">Projects</p>
       </div>
 
     </div>
@@ -159,7 +157,7 @@ function App() {
           {["Java", "Python", "HTML", "CSS", "JavaScript", "React", "UI/UX Design", "Problem Solving"].map((skill) => (
             <div
               key={skill}
-              className="bg-gray-900 p-4 rounded-xl text-center hover:bg-purple-600 transition duration-300"
+              className="bg-gray-100 dark:bg-gray-900 p-4 rounded-xl text-center hover:bg-purple-600 transition duration-300"
             >
               {skill}
             </div>
@@ -172,11 +170,11 @@ function App() {
         <h2 className="text-2xl font-semibold text-purple-300 mb-4">
           Education
         </h2>
-        <div className="bg-gray-900 p-6 rounded-xl shadow-lg">
+        <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl shadow-lg">
           <h3 className="text-xl font-semibold">
             B.E. CSE, Panimalar Engineering College
           </h3>
-          <p className="text-gray-400 mt-2">
+          <p className="text-gray-500 dark:text-gray-400 mt-2">
             2023 — 2027
           </p>
         </div>
@@ -189,21 +187,21 @@ function App() {
         </h2>
 
         <div className="grid md:grid-cols-2 gap-6">
-          <div className="bg-gray-900 p-6 rounded-xl hover:scale-105 transition duration-300">
-            <h3 className="text-xl font-semibold mb-2">
+          <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl hover:scale-105 transition duration-300">
+            <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-white">
               Student Attendance System
             </h3>
-            <p className="text-gray-400">
+            <p className="text-gray-500 dark:text-gray-400">
               GPS & IP-based attendance system with image processing and QR code support.
               Built using Python and web technologies.
             </p>
           </div>
 
-          <div className="bg-gray-900 p-6 rounded-xl hover:scale-105 transition duration-300">
-            <h3 className="text-xl font-semibold mb-2">
+          <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl hover:scale-105 transition duration-300">
+            <h3 className="text-xl font-semibold mb-2 text-gray-900 dark:text-white">
               Portfolio Website
             </h3>
-            <p className="text-gray-400">
+            <p className="text-gray-500 dark:text-gray-400">
               Personal portfolio built using React and Tailwind CSS with dark theme design.
             </p>
           </div>
@@ -216,9 +214,8 @@ function App() {
           Contact
         </h2>
 
-        <div className="bg-gray-900 p-6 rounded-xl space-y-3">
-          <p className="text-gray-300">
-            📧 
+        <div className="bg-gray-100 dark:bg-gray-900 p-6 rounded-xl space-y-3">
+<p className="text-gray-700 dark:text-gray-300 ">            📧 
             <a 
               href="mailto:sweetharadhakrishnan22@gmail.com" 
               className="text-purple-400 hover:underline ml-1"
@@ -227,7 +224,7 @@ function App() {
             </a>
           </p>
 
-          <p className="text-gray-300">
+          <p className="text-gray-700 dark:text-gray-300">
             💼 
             <a 
               href="https://www.linkedin.com/in/sweetha-radhakrishnan-a278932b8/" 
